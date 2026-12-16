@@ -26,7 +26,7 @@ La mayoría de comprobadores web te piden escribir tu contraseña en un formular
 ## Instalación
 
 ```bash
-git clone [https://github.com/Fernandez-Nico/pwn-check.git](https://github.com/Fernandez-Nico/pwn-check.git)
+git clone https://github.com/Fernandez-Nico/pwn-check.git
 cd pwn-check
 chmod +x pwn-check.sh
 ```
