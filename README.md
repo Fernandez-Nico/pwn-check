@@ -53,12 +53,12 @@ chmod +x pwn-check.sh
 ```text
 $ ./pwn-check.sh
 Introduce la contraseña a comprobar (no se mostrará en pantalla):
-⚠️  Encontrada en brechas conocidas: 18645 veces.
+  Encontrada en brechas conocidas: 18645 veces.
 Recomendación: no uses esta contraseña y cámbiala donde la tengas.
 
 $ ./pwn-check.sh
 Introduce la contraseña a comprobar (no se mostrará en pantalla):
-✅ No se han encontrado coincidencias en brechas conocidas.
+ No se han encontrado coincidencias en brechas conocidas.
 ```
 
 ---
